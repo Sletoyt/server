@@ -13,16 +13,19 @@ All necessary files are in the root directory:
 *   `autosync.sh` - Background 3-minute sync loop.
 *   `force_backup.sh` - Manual backup trigger.
 
+
 ---
 
 ## 🚀 How to Start the Server (VPS Instructions)
 
 Every time you get a new 15-minute VPS, open its terminal and paste the following command. 
 
-```bash
-apt install git
 
 **Note:** Replace `YOUR_GITHUB_TOKEN` with your actual GitHub PAT (starting with `ghp_...`).
+
+```bash
+apt install git
+```
 
 ```bash
 git clone https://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@github.com/Sletoyt/server.git && cd server && chmod +x *.sh && bash setup.sh
