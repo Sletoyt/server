@@ -6,7 +6,7 @@ services:
       - "25565:25565"
     environment:
       EULA: "TRUE"
-      TYPE: "VANILLA"
+      TYPE: "PAPER"
       VERSION: "LATEST"
       MEMORY: "2G"
       # RCON is used internally by autosync.sh / force_backup.sh to trigger
