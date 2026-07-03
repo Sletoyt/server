@@ -1,0 +1,13 @@
+{
+  "name": "sleto-panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight control panel for the Sleto Minecraft VPS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
