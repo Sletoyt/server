@@ -19,7 +19,10 @@ All necessary files are in the root directory:
 
 Every time you get a new 15-minute VPS, open its terminal and paste the following command. 
 
+```bash
+apt install git
+
 **Note:** Replace `YOUR_GITHUB_TOKEN` with your actual GitHub PAT (starting with `ghp_...`).
 
 ```bash
-git clone [https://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@github.com/Sletoyt/server.git](https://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@github.com/Sletoyt/server.git) && cd server && chmod +x *.sh && bash setup.sh
+git clone https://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@github.com/Sletoyt/server.git && cd server && chmod +x *.sh && bash setup.sh
